@@ -1,0 +1,11 @@
+ ICT Project – Lab 13
+
+Project: Development of a RAG-Based PDF Chatbot
+For this project i worked on creating a chatbot that can answer questions using information from a PDF . The PDF I used was grokking deep Learning.
+First i created my Github repository and added the README file. After that i created  account on Groq, pinecone and cloudflare and got the API key. I also uploaded the given notebook to Google Colab and made a separate copy for my work.
+ I then started working with different chunk sizes to see how the document would be divided. For the first setup, I used 200 as the chunk size and 20 as the overlap. This gave me 3288 chunks. For the second setup, I used 500 as the chunk size and 50 as the overlap which gave me 1253 chunks.
+I also tried the third setup with a chunk size of 1000 and an overlap of 100. However  faced a problem because the cloudflare API limit was exhausted. The  process could not be completed so I was unable to test this setup.
+. I also added a system prompt to the chatbot so that it would answer questions using the PDF instead of making up information.
+Once the chatbot was working i tested it using the question "Explain the concept of backpropagation and how it is used in neural networks." I used the same question for both completed setups so I could compare their answers. The 200/20 setup gave a shorter and simpler answer, while the 500/50 setup gave a more detailed explanation and included a code example.
+During the project i faced some issues with the daily limits especially while trying the 1000/100 configuration. Apart from that,i was able to complete the first two setups and get the chatbot working.
+At the end i prepared the project report with the results and comparison of the different configurations. The notebook, report and this log file are being prepared for the final gitHub submission.
