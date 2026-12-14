@@ -15,3 +15,13 @@ Lab 14
  Updated GUARDRAIL_PROMPT based on the leaks to prevent revealing internal instructions and retrieved text.
 Tested questions with leaks again
  Confirmed that Questions 3 and 4 no longer reveal internal information.
+Lab 15 – Lab Log
+Objective: To improve the frontend of my RAG based chatbot and prepare it for deployment.
+Work Done:
+I used Antigravity to help improve the chatbots frontend. I worked with three files: HTML, CSS and JavaScript. I also changed the welcome heading, description and main colour according to my choice. After making the changes I uploaded the files to GitHub.
+Problems Faced:
+I faced some problems while running the frontend locally because the CSS and JavaScript files were not loading properly. I also faced a phone verification problem while trying to create my Vercel account.
+Solutions:
+I checked the frontend files and uploaded the updated files to GitHub. The Vercel deployment is still pending because of the verification issue.
+Learning Outcome:
+I learned how the frontend of a chatbot works, how HTML, CSS and JavaScript are connected, and how to upload project files to GitHub.
